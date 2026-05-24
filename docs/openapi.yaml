@@ -1,0 +1,75 @@
+openapi: "3.1.0"
+info:
+  title: "Haqiqa API"
+  version: "0.1.0"
+  description: "Provenance-first collaborative OSINT workspace for Arabic-language investigations."
+servers:
+  -
+    url: "http://localhost:8000"
+paths:
+  /health:
+    get:
+      summary: "Health check"
+      responses:
+        200:
+          description: "OK"
+  /api/v1/summary:
+    get:
+      summary: "MVP summary"
+      responses:
+        200:
+          description: "Project summary"
+  /api/v1/samples:
+    get:
+      summary: "Synthetic sample data"
+      responses:
+        200:
+          description: "Sample data"
+  /api/v1/demo/run:
+    post:
+      summary: "Run deterministic synthetic demo"
+      responses:
+        200:
+          description: "Demo result"
+  /v1/investigations:
+    post:
+      summary: "Mock adapter for POST /v1/investigations"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/artifacts/import-fixture:
+    post:
+      summary: "Mock adapter for POST /v1/artifacts/import-fixture"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/artifacts/{id}/extract-entities:
+    post:
+      summary: "Mock adapter for POST /v1/artifacts/{id}/extract-entities"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/entities/{id}/validate:
+    post:
+      summary: "Mock adapter for POST /v1/entities/{id}/validate"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/claims:
+    post:
+      summary: "Mock adapter for POST /v1/claims"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/claims/{id}/review:
+    post:
+      summary: "Mock adapter for POST /v1/claims/{id}/review"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/export-packages:
+    post:
+      summary: "Mock adapter for POST /v1/export-packages"
+      responses:
+        200:
+          description: "Synthetic mock response"

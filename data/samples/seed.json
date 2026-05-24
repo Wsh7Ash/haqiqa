@@ -1,0 +1,34 @@
+{
+  "investigation": "Synthetic procurement and shipping records",
+  "artifacts": [
+    {
+      "id": "art-1",
+      "title": "Arabic invoice fixture",
+      "text": "شركة النور شحنت حاويات إلى ميناء النهضة في مايو."
+    },
+    {
+      "id": "art-2",
+      "title": "English port note",
+      "text": "Al Noor Trading scheduled two demo containers through Port Al-Nahda."
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-1",
+      "label": "شركة النور",
+      "type": "organization"
+    },
+    {
+      "id": "ent-2",
+      "label": "Port Al-Nahda",
+      "type": "location"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-1",
+      "status": "draft",
+      "confidence": "medium"
+    }
+  ]
+}
